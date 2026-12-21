@@ -74,6 +74,7 @@ describe('signature', function (): void {
 	});
 
 	it('leaves URLs unsigned with only a key or a salt', function (array $settings): void {
+		/** @var array<string,string> $settings */
 		$this->settings($settings);
 
 		expect(urlSignature(imageUrl()))->toBe('_');
