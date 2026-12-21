@@ -141,7 +141,7 @@ abstract class TestCase extends BaseTestCase
 	/**
 	 * Configures the plugin.
 	 *
-	 * @param array<mixed> $values
+	 * @param array<string,mixed> $values
 	 */
 	protected function settings(array $values): void
 	{
